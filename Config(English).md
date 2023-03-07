@@ -30,7 +30,7 @@ Default: `false`.
 Add recovery compass to HUD compass (beta!)  
 This can result in game crashes!  
 ***
-### `$f1_f8_location`.
+### `$f1_f8_location`
 type: string  
 Default: `"top"`.  
 
@@ -38,13 +38,13 @@ Location of the F1/F8 button on the HUD (touch).
 `"top"` = displayed alongside the top chat button, etc. (default).  
 `"right"` = displayed at bottom right.  
 ***
-### `$show_hotbar_navigator`.
+### `$show_hotbar_navigator`
 type: boolean  
 Default: `false`.  
 
 Show HUD hotbar navigator (touch).  
 ***
-### `$chat_tab_button_type`.
+### `$chat_tab_button_type`
 type: string  
 Default: `"vertical"`.  
 
@@ -60,7 +60,7 @@ New play screen with Gote-Supporter
 > ⚠The play screen may be replaced by OreUI in the future.  
 > Note that this setting may no longer work with future Minecraft updates.
 ***
-### `$play_screen_tab`.
+### `$play_screen_tab`
 Type: boolean  
 Default: `true`.  
 
@@ -68,7 +68,7 @@ Separate tabs for world and friends tabs on the play screen.
 > ⚠The play screen may be replaced by OreUI in the future.  
 > Note that this setting may not work with future Minecraft updates.
 ***
-### `$show_item_id_aux`.
+### `$show_item_id_aux`
 Type: boolean  
 Default: `false`.  
 
