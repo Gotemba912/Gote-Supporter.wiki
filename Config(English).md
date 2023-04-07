@@ -73,3 +73,5 @@ Type: boolean
 Default: `false`.  
 
 Show Item ID Aux on inventory screen (for JSON UI creators)  
+> ⚠Only mouse and controller are supported.  
+> Touch is not supported.
