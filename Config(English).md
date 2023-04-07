@@ -3,7 +3,7 @@ Gote-Supporter Config allows you to change the configuration of Gote-Supporter.
 ## Gote-Supporter Config Pack
 Gote-Supporter Config Pack allows you to save Gote-Supporter configuration.  
 This pack can only be applied to global resources.  
-[Download the latest Config Pack now](http://gotemba912.github.io/minecraft_addons/Gote-Supporter_Config.mcpack)  
+[Download the latest Config Pack now](https://github.com/Gotemba912/gote-blog-files/blob/main/Gote-Supporter_Config.mcpack?raw=true)  
 *If you have trouble downloading it, right click and "Save Link As."
 
 The settings can be found in the "Config" section of the Minecraft settings screen under "Gote-Supporter".  
