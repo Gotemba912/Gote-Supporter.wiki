@@ -75,3 +75,13 @@ Default: `false`.
 Show Item ID Aux on inventory screen (for JSON UI creators)  
 > ⚠Only mouse and controller are supported.  
 > Touch is not supported.
+***
+### `$playerlist_key`
+Type: string  
+Default: `"tab"`  
+
+Key to display player list in HUD  
+`"tab"` = Tab Key  
+`"f10"` = F10 Key
+> ⚠No other keys are supported.  
+> Only keyboards are supported.
