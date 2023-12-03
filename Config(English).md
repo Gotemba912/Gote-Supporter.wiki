@@ -11,6 +11,10 @@ It is currently not possible to change the settings directly from this screen.
 To change the settings, you need to edit `ConfigPack/ui/_global_variables.json`.
 ![image](https://user-images.githubusercontent.com/78265558/223427902-8026bd83-0cbd-41a8-8b68-8130b56c6c6f.png)
 
+★We have created a tool to easily generate configurations!★  
+https://gotemba912.github.io/minecraft_addons/gote-supporter-config/  
+Japanese only is supported for now.  
+
 ## Each setting item
 *Description of type  
 Boolean: `true` or `false`.  
