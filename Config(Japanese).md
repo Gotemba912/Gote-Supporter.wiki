@@ -11,6 +11,9 @@ Gote-Supporter Config Packとは、Gote-Supporterの設定を保存すること�
 設定を変更するには、`ConfigPack/ui/_global_variables.json`を編集する必要があります。
 ![image](https://user-images.githubusercontent.com/78265558/223422323-456fcec3-d882-45d9-aef9-1c37c3be24d4.png)
 
+★コンフィグをかんたんに生成できるツールをつくりました！★  
+こちらからどぞ https://gotemba912.github.io/minecraft_addons/gote-supporter-config/
+
 ## 各設定項目
 ※型の説明  
 真偽値: `true` か `false`  
