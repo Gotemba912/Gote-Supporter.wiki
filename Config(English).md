@@ -56,6 +56,12 @@ Placement of the Tab key on the chat screen.
 `"vertical"` = aligned with the bottom right corner.  
 `"horizontal"` = aligned with chat settings buttons, etc. below.  
 ***
+### `$play_screen_doubleclick`
+type: boolean  
+Default: `true`.  
+
+Make it so that you have to double click on the world button on the play screen to enter.  
+***
 ### `$playerlist_key`
 Type: string  
 Default: `"tab"`  
