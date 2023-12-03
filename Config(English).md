@@ -52,30 +52,6 @@ Placement of the Tab key on the chat screen.
 `"vertical"` = aligned with the bottom right corner.  
 `"horizontal"` = aligned with chat settings buttons, etc. below.  
 ***
-### `$new_play_screen`
-Type: boolean  
-Default: `true`.  
-
-New play screen with Gote-Supporter  
-> ⚠The play screen may be replaced by OreUI in the future.  
-> Note that this setting may no longer work with future Minecraft updates.
-***
-### `$play_screen_tab`
-Type: boolean  
-Default: `true`.  
-
-Separate tabs for world and friends tabs on the play screen.  
-> ⚠The play screen may be replaced by OreUI in the future.  
-> Note that this setting may not work with future Minecraft updates.
-***
-### `$show_item_id_aux`
-Type: boolean  
-Default: `false`.  
-
-Show Item ID Aux on inventory screen (for JSON UI creators)  
-> ⚠Only mouse and controller are supported.  
-> Touch is not supported.
-***
 ### `$playerlist_key`
 Type: string  
 Default: `"tab"`  
