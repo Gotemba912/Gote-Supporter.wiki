@@ -1,2 +1,2 @@
-Gote-Supporter by Yuka0745  
-[MCPEDL](https://mcpedl.com/gote-supporter/) ・ [Yuka's Blog](https://gote-server-yuka.blogspot.com/2021/09/gote-supporter.html)
+Gote-Supporter by YuuhaLand
+[ゆうはのブログ](https://gote-server-yuka.blogspot.com/2021/09/gote-supporter.html) ・ [Github](https://github.com/Gotemba912/Gote-Supporter) ・ [MCPEDL](https://mcpedl.com/gote-supporter/)
