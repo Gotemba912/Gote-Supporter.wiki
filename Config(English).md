@@ -27,6 +27,36 @@ Default: `true`.
 
 Display compass and clock on HUD.  
 ***
+### `$start_screen_gamertag`
+type: boolean  
+Default: `false`.  
+
+Display your gamertag and icon on the start screen  
+***
+### `$chest_screen_paperdoll`
+type: boolean  
+Default: `false`.  
+
+Display your own dolls on chest screen, etc. 
+***
+### `$inventory_screen_statusbar`
+type: boolean  
+Default: `false`.  
+
+Display of HP, hunger level, etc. on inventory screen, etc.
+***
+### `$show_hotbar_navigator`
+type: boolean  
+Default: `false`.  
+
+Show HUD hotbar navigator (touch).  
+***
+### `$play_screen_doubleclick`
+type: boolean  
+Default: `true`.  
+
+Make it so that you have to double click on the world button on the play screen to enter.  
+***
 ### `$show_recoverycompass`
 Type: boolean  
 Default: `false`.  
@@ -42,12 +72,6 @@ Location of the F1/F8 button on the HUD (touch).
 `"top"` = displayed alongside the top chat button, etc. (default).  
 `"right"` = displayed at bottom right.  
 ***
-### `$show_hotbar_navigator`
-type: boolean  
-Default: `false`.  
-
-Show HUD hotbar navigator (touch).  
-***
 ### `$chat_tab_button_type`
 type: string  
 Default: `"vertical"`.  
@@ -55,12 +79,6 @@ Default: `"vertical"`.
 Placement of the Tab key on the chat screen.  
 `"vertical"` = aligned with the bottom right corner.  
 `"horizontal"` = aligned with chat settings buttons, etc. below.  
-***
-### `$play_screen_doubleclick`
-type: boolean  
-Default: `true`.  
-
-Make it so that you have to double click on the world button on the play screen to enter.  
 ***
 ### `$playerlist_key`
 Type: string  
