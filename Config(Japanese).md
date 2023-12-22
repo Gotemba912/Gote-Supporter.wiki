@@ -26,6 +26,30 @@ Gote-Supporter Config Packとは、Gote-Supporterの設定を保存すること�
 
 HUDにコンパスと時計を表示  
 ***
+### `$start_screen_gamertag`
+型: 真偽値  
+デフォルト: `true`  
+
+スタート画面にゲーマータグとアイコンを表示
+***
+### `$inventory_screen_statusbar`
+型: 真偽値  
+デフォルト: `true`  
+
+インベントリ画面などにHPや空腹度などを表示
+***
+### `$chest_screen_paperdoll`
+型: 真偽値  
+デフォルト: `true`  
+
+チェスト画面などに自分の人形を表示
+***
+### `$show_hotbar_navigator`
+型: 真偽値  
+デフォルト: `false`  
+
+HUDのホットバーナビゲーターの表示(タッチ)  
+***
 ### `$show_recoverycompass`
 型: 真偽値  
 デフォルト: `false`  
@@ -40,12 +64,6 @@ HUDのコンパスにリカバリーコンパスを追加(ベータ!)
 HUDのF1/F8ボタンの位置(タッチ)  
 `"top"` = 上のチャットボタンなどと並べて表示 (デフォルト)  
 `"right"` = 右下に表示  
-***
-### `$show_hotbar_navigator`
-型: 真偽値  
-デフォルト: `false`  
-
-HUDのホットバーナビゲーターの表示(タッチ)  
 ***
 ### `$chat_tab_button_type`
 型: 文字列  
