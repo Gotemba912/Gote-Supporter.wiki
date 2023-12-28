@@ -29,9 +29,21 @@ Display compass and clock on HUD.
 ***
 ### `$start_screen_gamertag`
 type: boolean  
-Default: `false`.  
+Default: `true`.  
 
 Display your gamertag and icon on the start screen  
+***
+### `$show_gote_version`
+type: boolean  
+Default: `true`.  
+
+Gote-Supporter information is displayed on the start screen  
+***
+### `$show_build_number`
+type: boolean  
+Default: `false`.  
+
+Minecraft build number on Start screen  
 ***
 ### `$chest_screen_paperdoll`
 type: boolean  
@@ -41,7 +53,7 @@ Display your own dolls on chest screen, etc.
 ***
 ### `$inventory_screen_statusbar`
 type: boolean  
-Default: `false`.  
+Default: `true`.  
 
 Display of HP, hunger level, etc. on inventory screen, etc.
 ***
@@ -50,6 +62,12 @@ type: boolean
 Default: `false`.  
 
 Show HUD hotbar navigator (touch).  
+***
+### `$show_hotbar_number`
+type: boolean  
+Default: `false`.  
+
+Display numbers on hot bar  
 ***
 ### `$play_screen_doubleclick`
 type: boolean  
