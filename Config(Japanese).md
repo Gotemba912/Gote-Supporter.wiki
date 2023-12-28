@@ -32,6 +32,18 @@ HUDにコンパスと時計を表示
 
 スタート画面にゲーマータグとアイコンを表示
 ***
+### `$show_gote_version`
+型: 真偽値  
+デフォルト: `true`  
+
+スタート画面にGote-Supporterの情報を表示
+***
+### `$show_build_number`
+型: 真偽値  
+デフォルト: `false`  
+
+スタート画面にマイクラのビルド番号を表示
+***
 ### `$inventory_screen_statusbar`
 型: 真偽値  
 デフォルト: `true`  
@@ -49,6 +61,12 @@ HUDにコンパスと時計を表示
 デフォルト: `false`  
 
 HUDのホットバーナビゲーターの表示(タッチ)  
+***
+### `$show_hotbar_number`
+型: 真偽値  
+デフォルト: `false`  
+
+ホットバーに数字を表示  
 ***
 ### `$show_recoverycompass`
 型: 真偽値  
