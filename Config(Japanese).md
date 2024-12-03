@@ -12,7 +12,7 @@ Gote-Supporter Config Packとは、Gote-Supporterの設定を保存すること�
 ![image](https://user-images.githubusercontent.com/78265558/223422323-456fcec3-d882-45d9-aef9-1c37c3be24d4.png)
 
 ★コンフィグをかんたんに生成できるツールをつくりました！★  
-こちらからどぞ https://gotemba912.github.io/minecraft_addons/gote-supporter-config/
+こちらからどぞ https://yuuhaland.github.io/minecraft_addons/gote-supporter-config/
 
 ## 各設定項目
 ※型の説明  
@@ -62,7 +62,7 @@ HUDにコンパスと時計を表示
 
 HUDのホットバーナビゲーターの表示(タッチ)  
 > [!CAUTION]
-> v1.20.60現在ボタンが正しく反応しません。
+> v1.21.50現在ボタンが正しく反応しません。
 ***
 ### `$show_hotbar_number`
 型: 真偽値  
@@ -86,7 +86,7 @@ HUDのF1/F8ボタンの位置(タッチ)
 `"right"` = 右下に表示  
 `"none"` = 非表示  
 > [!CAUTION]
-> v1.20.60現在ボタンが正しく反応しません。
+> v1.21.50現在ボタンが正しく反応しません。
 ***
 ### `$chat_tab_button_type`
 型: 文字列  
