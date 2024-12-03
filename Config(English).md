@@ -12,7 +12,7 @@ To change the settings, you need to edit `ConfigPack/ui/_global_variables.json`.
 ![image](https://user-images.githubusercontent.com/78265558/223427902-8026bd83-0cbd-41a8-8b68-8130b56c6c6f.png)
 
 ★We have created a tool to easily generate configurations!★  
-https://gotemba912.github.io/minecraft_addons/gote-supporter-config/  
+https://yuuhaland.github.io/minecraft_addons/gote-supporter-config/  
 Japanese only is supported for now.  
 
 ## Each setting item
@@ -62,6 +62,8 @@ type: boolean
 Default: `false`.  
 
 Show HUD hotbar navigator (touch).  
+> [!CAUTION]
+> As of v1.21.50 the buttons do not respond properly.
 ***
 ### `$show_hotbar_number`
 type: boolean  
@@ -89,6 +91,9 @@ Default: `"top"`.
 Location of the F1/F8 button on the HUD (touch).  
 `"top"` = displayed alongside the top chat button, etc. (default).  
 `"right"` = displayed at bottom right.  
+`"none"` = hide  
+> [!CAUTION]
+> As of v1.21.50 the buttons do not respond properly.
 ***
 ### `$chat_tab_button_type`
 type: string  
@@ -105,5 +110,20 @@ Default: `"tab"`
 Key to display player list in HUD  
 `"tab"` = Tab Key  
 `"f10"` = F10 Key
-> ⚠No other keys are supported.  
+> [!WARNING]
+> No other keys are supported.  
 > Only keyboards are supported.
+***
+### `$show_locked_trade_items`
+type: boolean  
+default: `true`  
+
+Show items that villagers plan to sell
+***
+### `$enable_force_trade`
+type: boolean  
+default: `false`  
+
+You can force buy items that villagers are planning to sell.
+> [!CAUTION]
+> Enabling this could make trading less interesting!!!!
