@@ -61,9 +61,7 @@ Display of HP, hunger level, etc. on inventory screen, etc.
 type: boolean  
 Default: `false`.  
 
-Show HUD hotbar navigator (touch).  
-> [!CAUTION]
-> As of v1.21.50 the buttons do not respond properly.
+Show HUD hotbar navigator (touch).
 ***
 ### `$show_hotbar_number`
 type: boolean  
@@ -86,14 +84,12 @@ This can result in game crashes!
 ***
 ### `$f1_f8_location`
 type: string  
-Default: `"top"`.  
+Default: `"right"`.  
 
 Location of the F1/F8 button on the HUD (touch).  
 `"top"` = displayed alongside the top chat button, etc. (default).  
 `"right"` = displayed at bottom right.  
-`"none"` = hide  
-> [!CAUTION]
-> As of v1.21.50 the buttons do not respond properly.
+`"none"` = hide
 ***
 ### `$chat_tab_button_type`
 type: string  
@@ -126,4 +122,6 @@ default: `false`
 
 You can force buy items that villagers are planning to sell.
 > [!CAUTION]
-> Enabling this could make trading less interesting!!!!
+> Enabling this could make trading less interesting!!!!  
+> Also, using this on the server may result in a ban!  
+> **You are solely responsible for any problems that occur as a result of using this!**
