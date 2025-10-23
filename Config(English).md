@@ -3,7 +3,7 @@ Gote-Supporter Config allows you to change the configuration of Gote-Supporter.
 ## Gote-Supporter Config Pack
 Gote-Supporter Config Pack allows you to save Gote-Supporter configuration.  
 This pack can only be applied to global resources.  
-[Download the latest Config Pack now](https://github.com/Gotemba912/haihubutu/raw/main/minecraft/Gote-Supporter_Config.mcpack)  
+[Download the latest Config Pack now](https://github.com/GotembaYuka/haihubutu/raw/main/minecraft/Gote-Supporter_Config.mcpack)  
 *If you have trouble downloading it, right click and "Save Link As."
 
 The settings can be found in the "Config" section of the Minecraft settings screen under "Gote-Supporter".  
@@ -12,7 +12,7 @@ To change the settings, you need to edit `ConfigPack/ui/_global_variables.json`.
 ![image](https://user-images.githubusercontent.com/78265558/223427902-8026bd83-0cbd-41a8-8b68-8130b56c6c6f.png)
 
 ★We have created a tool to easily generate configurations!★  
-https://yuuhaland.github.io/minecraft_addons/gote-supporter-config/  
+https://gotembayuka.github.io/minecraft_addons/gote-supporter-config/  
 Japanese only is supported for now.  
 
 ## Each setting item
