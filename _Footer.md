@@ -1,2 +1,2 @@
-Gote-Supporter by Yuka0813  
-[ゆうはのブログ](https://gote-server-yuka.blogspot.com/2021/09/gote-supporter.html) ・ [クラフターズコロニー](https://minecraft-mcworld.com/74563/) ・ [Github](https://github.com/Gotemba912/Gote-Supporter) ・ [MCPEDL](https://mcpedl.com/gote-supporter/)
+Gote-Supporter by Yuka0745  
+[優香のメモ帳](https://gote-server-yuka.blogspot.com/2021/09/gote-supporter.html) ・ [クラフターズコロニー](https://minecraft-mcworld.com/74563/) ・ [Github](https://github.com/Gotemba912/Gote-Supporter) ・ [MCPEDL](https://mcpedl.com/gote-supporter/)
